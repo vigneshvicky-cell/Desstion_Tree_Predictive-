@@ -7,7 +7,7 @@ export default function Graph3D({ data }) {
   const [error, setError] = useState(false);
 
   useEffect(() => {
-    fetch("http://localhost:8003/points")
+   fetch(`${import.meta.env.VITE_API_URL}/points`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setPoints)
       .catch(() => setError(true));
