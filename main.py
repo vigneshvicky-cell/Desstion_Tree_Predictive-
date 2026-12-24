@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 app = FastAPI()
-origins = ["http://localhost:5173", "http://localhost:5174"]
+origins = ["http://localhost:5173", "http://localhost:5174", "https://desstion-tree-predictive.vercel.app"]
 if os.getenv("FRONTEND_URL"):
     origins.append(os.getenv("FRONTEND_URL"))
 
